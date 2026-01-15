@@ -13,17 +13,81 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "ExpoLocalization_supportsRTL": true,
+        "ExpoLocalization_forcesRTL": false,
+        "CFBundleLocalizations": [
+          "en",
+          "ar",
+          "hi",
+          "tl",
+          "bn",
+          "ur",
+          "si",
+          "ta",
+          "am",
+          "ne",
+          "en",
+          "ar",
+          "hi",
+          "tl",
+          "bn",
+          "ur",
+          "si",
+          "ta",
+          "am",
+          "ne"
+        ]
+      },
+      "bundleIdentifier": "com.ahmedbaset.exporepro"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.ahmedbaset.exporepro"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-localization",
+        {
+          "supportsRTL": true,
+          "forcesRTL": false,
+          "allowDynamicLocaleChangesAndroid": true,
+          "supportedLocales": {
+            "ios": [
+              "en",
+              "ar",
+              "hi",
+              "tl",
+              "bn",
+              "ur",
+              "si",
+              "ta",
+              "am",
+              "ne"
+            ],
+            "android": [
+              "en",
+              "ar",
+              "hi",
+              "tl",
+              "bn",
+              "ur",
+              "si",
+              "ta",
+              "am",
+              "ne"
+            ]
+          }
+        }
+      ]
+    ]
   }
 }
